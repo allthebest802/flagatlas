@@ -1,23 +1,57 @@
 # FlagAtlas _redirects file
-# Fixes trailing slash redirect errors showing in Search Console
+# Note: Netlify adds trailing slashes to folder pages by itself (e.g. /daily -> /daily/),
+# and it ignores trailing slashes when matching these rules, so don't add
+# rules like "/daily /daily/" here - they can cause redirect loops.
 
-/adventure          /adventure/         301
-/privacy            /privacy/           301
-/daily              /daily/             301
-/quiz               /quiz/              301
-/facts              /facts/             301
-/explorer           /explorer/          301
+# Old page addresses
 /explorer.html      /explorer/          301
-/worldcup           /worldcup/          301
-/challenges         /challenges/        301
-/sitemap.xml        /sitemap.xml        200
 
 # Book link printed on the colouring PDFs
 /book               /books/             301
-/book/              /books/             301
 
 # Old colouring folders with capital letters (replaced by lowercase pages)
 /colouring/Taiwan/*         /colouring/taiwan/          301
 /colouring/Taiwan           /colouring/taiwan/          301
 /colouring/faroe-Islands/*  /colouring/faroe-islands/   301
 /colouring/faroe-Islands    /colouring/faroe-islands/   301
+
+# Old country addresses
+/explorer/democratic-republic-of-congo/      /explorer/dr-congo/                        301
+/explorer/saint-vincent-and-the-grenadines/  /explorer/st-vincent-and-the-grenadines/   301
+/explorer/%EF%BB%BFafghanistan/              /explorer/afghanistan/                     301
+
+# Territories used to live under /explorer/ - they moved to /territories/
+/explorer/aland/                      /territories/aland/                     301
+/explorer/american-samoa/             /territories/american-samoa/            301
+/explorer/aruba/                      /territories/aruba/                     301
+/explorer/bermuda/                    /territories/bermuda/                   301
+/explorer/british-virgin-islands/     /territories/british-virgin-islands/    301
+/explorer/cayman-islands/             /territories/cayman-islands/            301
+/explorer/cook-islands/               /territories/cook-islands/              301
+/explorer/curacao/                    /territories/curacao/                   301
+/explorer/england/                    /territories/england/                   301
+/explorer/falkland-islands/           /territories/falkland-islands/          301
+/explorer/faroe-islands/              /territories/faroe-islands/             301
+/explorer/french-guiana/              /territories/french-guiana/             301
+/explorer/french-polynesia/           /territories/french-polynesia/          301
+/explorer/gibraltar/                  /territories/gibraltar/                 301
+/explorer/greenland/                  /territories/greenland/                 301
+/explorer/guadeloupe/                 /territories/guadeloupe/                301
+/explorer/guam/                       /territories/guam/                      301
+/explorer/guernsey/                   /territories/guernsey/                  301
+/explorer/hong-kong/                  /territories/hong-kong/                 301
+/explorer/isle-of-man/                /territories/isle-of-man/               301
+/explorer/jersey/                     /territories/jersey/                    301
+/explorer/macau/                      /territories/macau/                     301
+/explorer/martinique/                 /territories/martinique/                301
+/explorer/niue/                       /territories/niue/                      301
+/explorer/northern-ireland/           /territories/northern-ireland/          301
+/explorer/northern-mariana-islands/   /territories/northern-mariana-islands/  301
+/explorer/puerto-rico/                /territories/puerto-rico/               301
+/explorer/reunion/                    /territories/reunion/                   301
+/explorer/scotland/                   /territories/scotland/                  301
+/explorer/sint-maarten/               /territories/sint-maarten/              301
+/explorer/taiwan/                     /territories/taiwan/                    301
+/explorer/us-virgin-islands/          /territories/us-virgin-islands/         301
+/explorer/wales/                      /territories/wales/                     301
+/explorer/western-sahara/             /territories/western-sahara/            301
