@@ -6,6 +6,11 @@
 # Old page addresses
 /explorer.html      /explorer/          301
 
+# Folders of flag images have no page of their own - send visitors to the Explorer
+# (only the folder address itself is redirected; the image files still load normally)
+/flags/             /explorer/          301
+/images/flags/      /explorer/          301
+
 # Book link printed on the colouring PDFs
 /book               /books/             301
 
