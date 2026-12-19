@@ -292,3 +292,29 @@
 /flags/turkmenistan/               /explorer/turkmenistan/                    301
 /flags/tuvalu/                     /explorer/tuvalu/                          301
 /flags/zimbabwe/                   /explorer/zimbabwe/                        301
+
+# Duplicate guide pages and merged flag-facts pages (removed Dec 2026)
+/guides/flags-of-countries-that-no-longer-exist/                 /guides/flags-countries-no-longer-exist/     301
+/guides/flags-that-have-changed-after-independence/              /guides/flags-changed-after-independence/    301
+/guides/history-union-flags-colours/                             /guides/history-union-flag-colours/          301
+/guides/how-are-national-flags-designed/                         /guides/how-national-flags-are-designed/     301
+/guides/national-flags-vs-civil-flags/                           /guides/national-vs-civil-flags/             301
+/guides/story-behind-the-union-jack/                             /guides/story-behind-union-jack/             301
+/guides/the-history-of-the-union-flags-colours/                  /guides/history-union-flag-colours/          301
+/guides/the-most-unusual-flags-in-the-world/                     /guides/most-unusual-flags/                  301
+/guides/the-story-behind-the-union-jack/                         /guides/story-behind-union-jack/             301
+/guides/the-worlds-most-complicated-flags/                       /guides/worlds-most-complicated-flags/       301
+/guides/the-worlds-oldest-national-flags/                        /guides/oldest-national-flags/               301
+/guides/the-worlds-simplest-flags/                               /guides/worlds-simplest-flags/               301
+/guides/what-do-the-colours-on-flags-mean/                       /guides/what-do-colours-on-flags-mean/       301
+/guides/what-do-the-stars-on-flags-mean/                         /guides/what-do-stars-on-flags-mean/         301
+/guides/what-is-the-difference-between-a-country-and-a-territory/ /guides/country-vs-territory/                301
+/guides/why-afghanistan-changed-flags/                           /guides/afghanistan-flags/                   301
+/guides/why-are-some-flags-almost-identical/                     /guides/flags-almost-identical/              301
+/guides/why-do-countries-change-their-flags/                     /guides/how-countries-change-flags/          301
+/guides/why-do-flags-have-stars-and-moons/                       /guides/why-flags-have-stars-and-moons/      301
+/guides/why-do-so-many-flags-have-crosses/                       /guides/why-flags-have-crosses/              301
+/guides/why-do-some-countries-have-more-than-one-flag/           /guides/countries-more-than-one-flag/        301
+/flag-facts/oldest-national-flags/                               /guides/oldest-national-flags/               301
+/flag-facts/square-national-flags/                               /guides/why-switzerland-square-flag/         301
+/flag-facts/non-rectangular-flags/                               /guides/why-nepal-flag-is-different/         301
