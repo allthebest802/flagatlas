@@ -3,3 +3,5 @@ Disallow: /explorer/?
 Allow: /
 
 Sitemap: https://flagatlas.co.uk/sitemap.xml
+Sitemap: https://flagatlas.co.uk/sitemap-images.xml
+Sitemap: https://flagatlas.co.uk/sitemap-flags.xml

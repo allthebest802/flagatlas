@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/taiwan/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/taiwan-flag-colouring-page.webp</image:loc>
+      <image:title>Taiwan flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Taiwan flag colouring page outline</image:caption>
+    </image:image>
+  </url>
   <url>
     <loc>https://flagatlas.co.uk/colouring/afghanistan/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/afghanistan-flag-colouring-page.webp</image:loc>
       <image:title>Afghanistan flag colouring page — free printable outline</image:title>
-      <image:caption>Afghanistan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Afghanistan flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/aland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/aland-flag-colouring-page.webp</image:loc>
+      <image:title>Åland flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Åland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -14,7 +29,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/albania-flag-colouring-page.webp</image:loc>
       <image:title>Albania flag colouring page — free printable outline</image:title>
-      <image:caption>Albania flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Albania flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -22,7 +37,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/algeria-flag-colouring-page.webp</image:loc>
       <image:title>Algeria flag colouring page — free printable outline</image:title>
-      <image:caption>Algeria flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Algeria flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/american-samoa/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/american-samoa-flag-colouring-page.webp</image:loc>
+      <image:title>American Samoa flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable American Samoa flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -30,7 +53,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/andorra-flag-colouring-page.webp</image:loc>
       <image:title>Andorra flag colouring page — free printable outline</image:title>
-      <image:caption>Andorra flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Andorra flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -38,7 +61,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/angola-flag-colouring-page.webp</image:loc>
       <image:title>Angola flag colouring page — free printable outline</image:title>
-      <image:caption>Angola flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Angola flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -46,7 +69,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/antigua-and-barbuda-flag-colouring-page.webp</image:loc>
       <image:title>Antigua and Barbuda flag colouring page — free printable outline</image:title>
-      <image:caption>Antigua and Barbuda flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Antigua and Barbuda flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/antigua-and-barbuda/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/antigua-and-barbuda-flag-colouring-page.webp</image:loc>
+      <image:title>Antigua and Barbuda flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Antigua and Barbuda flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -54,7 +85,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/argentina-flag-colouring-page.webp</image:loc>
       <image:title>Argentina flag colouring page — free printable outline</image:title>
-      <image:caption>Argentina flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Argentina flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -62,7 +93,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/armenia-flag-colouring-page.webp</image:loc>
       <image:title>Armenia flag colouring page — free printable outline</image:title>
-      <image:caption>Armenia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Armenia flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/aruba/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/aruba-flag-colouring-page.webp</image:loc>
+      <image:title>Aruba flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Aruba flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -70,7 +109,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/australia-flag-colouring-page.webp</image:loc>
       <image:title>Australia flag colouring page — free printable outline</image:title>
-      <image:caption>Australia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Australia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -78,7 +117,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/austria-flag-colouring-page.webp</image:loc>
       <image:title>Austria flag colouring page — free printable outline</image:title>
-      <image:caption>Austria flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Austria flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -86,7 +125,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/azerbaijan-flag-colouring-page.webp</image:loc>
       <image:title>Azerbaijan flag colouring page — free printable outline</image:title>
-      <image:caption>Azerbaijan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Azerbaijan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -94,7 +133,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bahamas-flag-colouring-page.webp</image:loc>
       <image:title>Bahamas flag colouring page — free printable outline</image:title>
-      <image:caption>Bahamas flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bahamas flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -102,7 +141,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bahrain-flag-colouring-page.webp</image:loc>
       <image:title>Bahrain flag colouring page — free printable outline</image:title>
-      <image:caption>Bahrain flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bahrain flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -110,7 +149,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bangladesh-flag-colouring-page.webp</image:loc>
       <image:title>Bangladesh flag colouring page — free printable outline</image:title>
-      <image:caption>Bangladesh flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bangladesh flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -118,7 +157,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/barbados-flag-colouring-page.webp</image:loc>
       <image:title>Barbados flag colouring page — free printable outline</image:title>
-      <image:caption>Barbados flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Barbados flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -126,7 +165,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/belarus-flag-colouring-page.webp</image:loc>
       <image:title>Belarus flag colouring page — free printable outline</image:title>
-      <image:caption>Belarus flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Belarus flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -134,7 +173,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/belgium-flag-colouring-page.webp</image:loc>
       <image:title>Belgium flag colouring page — free printable outline</image:title>
-      <image:caption>Belgium flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Belgium flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -142,7 +181,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/belize-flag-colouring-page.webp</image:loc>
       <image:title>Belize flag colouring page — free printable outline</image:title>
-      <image:caption>Belize flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Belize flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -150,7 +189,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/benin-flag-colouring-page.webp</image:loc>
       <image:title>Benin flag colouring page — free printable outline</image:title>
-      <image:caption>Benin flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Benin flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/bermuda/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/bermuda-flag-colouring-page.webp</image:loc>
+      <image:title>Bermuda flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Bermuda flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -158,7 +205,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bhutan-flag-colouring-page.webp</image:loc>
       <image:title>Bhutan flag colouring page — free printable outline</image:title>
-      <image:caption>Bhutan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bhutan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -166,7 +213,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bolivia-flag-colouring-page.webp</image:loc>
       <image:title>Bolivia flag colouring page — free printable outline</image:title>
-      <image:caption>Bolivia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bolivia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -174,7 +221,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bosnia-and-herzegovina-flag-colouring-page.webp</image:loc>
       <image:title>Bosnia and Herzegovina flag colouring page — free printable outline</image:title>
-      <image:caption>Bosnia and Herzegovina flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bosnia and Herzegovina flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -182,7 +229,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/botswana-flag-colouring-page.webp</image:loc>
       <image:title>Botswana flag colouring page — free printable outline</image:title>
-      <image:caption>Botswana flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Botswana flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -190,7 +237,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/brazil-flag-colouring-page.webp</image:loc>
       <image:title>Brazil flag colouring page — free printable outline</image:title>
-      <image:caption>Brazil flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Brazil flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/british-virgin-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/british-virgin-islands-flag-colouring-page.webp</image:loc>
+      <image:title>British Virgin Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable British Virgin Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -198,7 +253,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/brunei-flag-colouring-page.webp</image:loc>
       <image:title>Brunei flag colouring page — free printable outline</image:title>
-      <image:caption>Brunei flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Brunei flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -206,7 +261,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/bulgaria-flag-colouring-page.webp</image:loc>
       <image:title>Bulgaria flag colouring page — free printable outline</image:title>
-      <image:caption>Bulgaria flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Bulgaria flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -214,7 +269,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/burkina-faso-flag-colouring-page.webp</image:loc>
       <image:title>Burkina Faso flag colouring page — free printable outline</image:title>
-      <image:caption>Burkina Faso flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Burkina Faso flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/burkina-faso/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/burkina-faso-flag-colouring-page.webp</image:loc>
+      <image:title>Burkina Faso flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Burkina Faso flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -222,7 +285,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/burundi-flag-colouring-page.webp</image:loc>
       <image:title>Burundi flag colouring page — free printable outline</image:title>
-      <image:caption>Burundi flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Burundi flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -230,7 +293,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/cambodia-flag-colouring-page.webp</image:loc>
       <image:title>Cambodia flag colouring page — free printable outline</image:title>
-      <image:caption>Cambodia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Cambodia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -238,7 +301,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/cameroon-flag-colouring-page.webp</image:loc>
       <image:title>Cameroon flag colouring page — free printable outline</image:title>
-      <image:caption>Cameroon flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Cameroon flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -246,7 +309,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/canada-flag-colouring-page.webp</image:loc>
       <image:title>Canada flag colouring page — free printable outline</image:title>
-      <image:caption>Canada flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Canada flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -254,7 +317,31 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/cape-verde-flag-colouring-page.webp</image:loc>
       <image:title>Cape Verde flag colouring page — free printable outline</image:title>
-      <image:caption>Cape Verde flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Cape Verde flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/cayman-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/cayman-islands-flag-colouring-page.webp</image:loc>
+      <image:title>Cayman Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Cayman Islands flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/central-african-republic/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/central-african-republic-flag-colouring-page.webp</image:loc>
+      <image:title>Central African Republic flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Central African Republic flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/central-african-republic/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/central-african-republic-flag-colouring-page.webp</image:loc>
+      <image:title>Central African Republic flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Central African Republic flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -262,15 +349,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/chad-flag-colouring-page.webp</image:loc>
       <image:title>Chad flag colouring page — free printable outline</image:title>
-      <image:caption>Chad flag colouring page — free printable outline</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/colouring/central-african-republic/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/images/central-african-republic-flag-colouring-page.webp</image:loc>
-      <image:title>Central African Rep. flag colouring page — free printable outline</image:title>
-      <image:caption>Central African Rep. flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Chad flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -278,7 +357,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/chile-flag-colouring-page.webp</image:loc>
       <image:title>Chile flag colouring page — free printable outline</image:title>
-      <image:caption>Chile flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Chile flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -286,7 +365,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/china-flag-colouring-page.webp</image:loc>
       <image:title>China flag colouring page — free printable outline</image:title>
-      <image:caption>China flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable China flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -294,7 +373,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/colombia-flag-colouring-page.webp</image:loc>
       <image:title>Colombia flag colouring page — free printable outline</image:title>
-      <image:caption>Colombia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Colombia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -302,7 +381,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/comoros-flag-colouring-page.webp</image:loc>
       <image:title>Comoros flag colouring page — free printable outline</image:title>
-      <image:caption>Comoros flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Comoros flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/cook-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/cook-islands-flag-colouring-page.webp</image:loc>
+      <image:title>Cook Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Cook Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -310,7 +397,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/costa-rica-flag-colouring-page.webp</image:loc>
       <image:title>Costa Rica flag colouring page — free printable outline</image:title>
-      <image:caption>Costa Rica flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Costa Rica flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -318,7 +405,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/croatia-flag-colouring-page.webp</image:loc>
       <image:title>Croatia flag colouring page — free printable outline</image:title>
-      <image:caption>Croatia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Croatia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -326,7 +413,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/cuba-flag-colouring-page.webp</image:loc>
       <image:title>Cuba flag colouring page — free printable outline</image:title>
-      <image:caption>Cuba flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Cuba flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/curacao/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/curacao-flag-colouring-page.webp</image:loc>
+      <image:title>Curaçao flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Curaçao flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -334,7 +429,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/cyprus-flag-colouring-page.webp</image:loc>
       <image:title>Cyprus flag colouring page — free printable outline</image:title>
-      <image:caption>Cyprus flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Cyprus flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -342,7 +437,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/czechia-flag-colouring-page.webp</image:loc>
       <image:title>Czechia flag colouring page — free printable outline</image:title>
-      <image:caption>Czechia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Czechia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -350,7 +445,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/denmark-flag-colouring-page.webp</image:loc>
       <image:title>Denmark flag colouring page — free printable outline</image:title>
-      <image:caption>Denmark flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Denmark flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -358,7 +453,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/djibouti-flag-colouring-page.webp</image:loc>
       <image:title>Djibouti flag colouring page — free printable outline</image:title>
-      <image:caption>Djibouti flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Djibouti flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -366,7 +461,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/dominica-flag-colouring-page.webp</image:loc>
       <image:title>Dominica flag colouring page — free printable outline</image:title>
-      <image:caption>Dominica flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Dominica flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -374,7 +469,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/dominican-republic-flag-colouring-page.webp</image:loc>
       <image:title>Dominican Republic flag colouring page — free printable outline</image:title>
-      <image:caption>Dominican Republic flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Dominican Republic flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -382,7 +477,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/dr-congo-flag-colouring-page.webp</image:loc>
       <image:title>DR Congo flag colouring page — free printable outline</image:title>
-      <image:caption>DR Congo flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable DR Congo flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/dr-congo/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/dr-congo-flag-colouring-page.webp</image:loc>
+      <image:title>DR Congo flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable DR Congo flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -390,7 +493,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/east-timor-flag-colouring-page.webp</image:loc>
       <image:title>East Timor flag colouring page — free printable outline</image:title>
-      <image:caption>East Timor flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable East Timor flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -398,7 +501,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/ecuador-flag-colouring-page.webp</image:loc>
       <image:title>Ecuador flag colouring page — free printable outline</image:title>
-      <image:caption>Ecuador flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Ecuador flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -406,7 +509,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/egypt-flag-colouring-page.webp</image:loc>
       <image:title>Egypt flag colouring page — free printable outline</image:title>
-      <image:caption>Egypt flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Egypt flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -414,7 +517,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/el-salvador-flag-colouring-page.webp</image:loc>
       <image:title>El Salvador flag colouring page — free printable outline</image:title>
-      <image:caption>El Salvador flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable El Salvador flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/england/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/england-flag-colouring-page.webp</image:loc>
+      <image:title>England flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable England flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -422,7 +533,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/equatorial-guinea-flag-colouring-page.webp</image:loc>
       <image:title>Equatorial Guinea flag colouring page — free printable outline</image:title>
-      <image:caption>Equatorial Guinea flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Equatorial Guinea flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -430,7 +541,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/eritrea-flag-colouring-page.webp</image:loc>
       <image:title>Eritrea flag colouring page — free printable outline</image:title>
-      <image:caption>Eritrea flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Eritrea flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -438,7 +549,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/estonia-flag-colouring-page.webp</image:loc>
       <image:title>Estonia flag colouring page — free printable outline</image:title>
-      <image:caption>Estonia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Estonia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -446,7 +557,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/eswatini-flag-colouring-page.webp</image:loc>
       <image:title>Eswatini flag colouring page — free printable outline</image:title>
-      <image:caption>Eswatini flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Eswatini flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -454,7 +565,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/ethiopia-flag-colouring-page.webp</image:loc>
       <image:title>Ethiopia flag colouring page — free printable outline</image:title>
-      <image:caption>Ethiopia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Ethiopia flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/falkland-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/falkland-islands-flag-colouring-page.webp</image:loc>
+      <image:title>Falkland Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Falkland Islands flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/faroe-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/faroe-islands-flag-colouring-page.webp</image:loc>
+      <image:title>Faroe Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Faroe Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -462,7 +589,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/fiji-flag-colouring-page.webp</image:loc>
       <image:title>Fiji flag colouring page — free printable outline</image:title>
-      <image:caption>Fiji flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Fiji flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -470,7 +597,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/finland-flag-colouring-page.webp</image:loc>
       <image:title>Finland flag colouring page — free printable outline</image:title>
-      <image:caption>Finland flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Finland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -478,7 +605,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/france-flag-colouring-page.webp</image:loc>
       <image:title>France flag colouring page — free printable outline</image:title>
-      <image:caption>France flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable France flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/french-guiana/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/french-guiana-flag-colouring-page.webp</image:loc>
+      <image:title>French Guiana flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable French Guiana flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/french-polynesia/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/french-polynesia-flag-colouring-page.webp</image:loc>
+      <image:title>French Polynesia flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable French Polynesia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -486,7 +629,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/gabon-flag-colouring-page.webp</image:loc>
       <image:title>Gabon flag colouring page — free printable outline</image:title>
-      <image:caption>Gabon flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Gabon flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -494,7 +637,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/gambia-flag-colouring-page.webp</image:loc>
       <image:title>Gambia flag colouring page — free printable outline</image:title>
-      <image:caption>Gambia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Gambia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -502,15 +645,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/georgia-flag-colouring-page.webp</image:loc>
       <image:title>Georgia flag colouring page — free printable outline</image:title>
-      <image:caption>Georgia flag colouring page — free printable outline</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/colouring/ghana/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/images/ghana-flag-colouring-page.webp</image:loc>
-      <image:title>Ghana flag colouring page — free printable outline</image:title>
-      <image:caption>Ghana flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Georgia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -518,7 +653,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/germany-flag-colouring-page.webp</image:loc>
       <image:title>Germany flag colouring page — free printable outline</image:title>
-      <image:caption>Germany flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Germany flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/ghana/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/ghana-flag-colouring-page.webp</image:loc>
+      <image:title>Ghana flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Ghana flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/gibraltar/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/gibraltar-flag-colouring-page.webp</image:loc>
+      <image:title>Gibraltar flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Gibraltar flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -526,7 +677,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/greece-flag-colouring-page.webp</image:loc>
       <image:title>Greece flag colouring page — free printable outline</image:title>
-      <image:caption>Greece flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Greece flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/greenland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/greenland-flag-colouring-page.webp</image:loc>
+      <image:title>Greenland flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Greenland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -534,7 +693,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/grenada-flag-colouring-page.webp</image:loc>
       <image:title>Grenada flag colouring page — free printable outline</image:title>
-      <image:caption>Grenada flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Grenada flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/guadeloupe/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/guadeloupe-flag-colouring-page.webp</image:loc>
+      <image:title>Guadeloupe flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Guadeloupe flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/guam/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/guam-flag-colouring-page.webp</image:loc>
+      <image:title>Guam flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Guam flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -542,7 +717,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/guatemala-flag-colouring-page.webp</image:loc>
       <image:title>Guatemala flag colouring page — free printable outline</image:title>
-      <image:caption>Guatemala flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Guatemala flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/guernsey/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/guernsey-flag-colouring-page.webp</image:loc>
+      <image:title>Guernsey flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Guernsey flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -550,7 +733,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/guinea-flag-colouring-page.webp</image:loc>
       <image:title>Guinea flag colouring page — free printable outline</image:title>
-      <image:caption>Guinea flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Guinea flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -558,7 +741,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/guinea-bissau-flag-colouring-page.webp</image:loc>
       <image:title>Guinea-Bissau flag colouring page — free printable outline</image:title>
-      <image:caption>Guinea-Bissau flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Guinea-Bissau flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/guinea-bissau/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/guinea-bissau-flag-colouring-page.webp</image:loc>
+      <image:title>Guinea-Bissau flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Guinea-Bissau flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -566,7 +757,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/guyana-flag-colouring-page.webp</image:loc>
       <image:title>Guyana flag colouring page — free printable outline</image:title>
-      <image:caption>Guyana flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Guyana flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -574,7 +765,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/haiti-flag-colouring-page.webp</image:loc>
       <image:title>Haiti flag colouring page — free printable outline</image:title>
-      <image:caption>Haiti flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Haiti flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -582,7 +773,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/honduras-flag-colouring-page.webp</image:loc>
       <image:title>Honduras flag colouring page — free printable outline</image:title>
-      <image:caption>Honduras flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Honduras flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/hong-kong/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/hong-kong-flag-colouring-page.webp</image:loc>
+      <image:title>Hong Kong flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Hong Kong flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -590,7 +789,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/hungary-flag-colouring-page.webp</image:loc>
       <image:title>Hungary flag colouring page — free printable outline</image:title>
-      <image:caption>Hungary flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Hungary flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -598,7 +797,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/iceland-flag-colouring-page.webp</image:loc>
       <image:title>Iceland flag colouring page — free printable outline</image:title>
-      <image:caption>Iceland flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Iceland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -606,7 +805,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/india-flag-colouring-page.webp</image:loc>
       <image:title>India flag colouring page — free printable outline</image:title>
-      <image:caption>India flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable India flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -614,7 +813,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/indonesia-flag-colouring-page.webp</image:loc>
       <image:title>Indonesia flag colouring page — free printable outline</image:title>
-      <image:caption>Indonesia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Indonesia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -622,7 +821,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/iran-flag-colouring-page.webp</image:loc>
       <image:title>Iran flag colouring page — free printable outline</image:title>
-      <image:caption>Iran flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Iran flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -630,7 +829,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/iraq-flag-colouring-page.webp</image:loc>
       <image:title>Iraq flag colouring page — free printable outline</image:title>
-      <image:caption>Iraq flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Iraq flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -638,7 +837,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/ireland-flag-colouring-page.webp</image:loc>
       <image:title>Ireland flag colouring page — free printable outline</image:title>
-      <image:caption>Ireland flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Ireland flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/isle-of-man/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/isle-of-man-flag-colouring-page.webp</image:loc>
+      <image:title>Isle of Man flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Isle of Man flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -646,7 +853,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/israel-flag-colouring-page.webp</image:loc>
       <image:title>Israel flag colouring page — free printable outline</image:title>
-      <image:caption>Israel flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Israel flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -654,7 +861,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/italy-flag-colouring-page.webp</image:loc>
       <image:title>Italy flag colouring page — free printable outline</image:title>
-      <image:caption>Italy flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Italy flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -662,7 +869,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/ivory-coast-flag-colouring-page.webp</image:loc>
       <image:title>Ivory Coast flag colouring page — free printable outline</image:title>
-      <image:caption>Ivory Coast flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Ivory Coast flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -670,7 +877,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/jamaica-flag-colouring-page.webp</image:loc>
       <image:title>Jamaica flag colouring page — free printable outline</image:title>
-      <image:caption>Jamaica flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Jamaica flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -678,7 +885,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/japan-flag-colouring-page.webp</image:loc>
       <image:title>Japan flag colouring page — free printable outline</image:title>
-      <image:caption>Japan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Japan flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/jersey/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/jersey-flag-colouring-page.webp</image:loc>
+      <image:title>Jersey flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Jersey flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -686,7 +901,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/jordan-flag-colouring-page.webp</image:loc>
       <image:title>Jordan flag colouring page — free printable outline</image:title>
-      <image:caption>Jordan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Jordan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -694,7 +909,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/kazakhstan-flag-colouring-page.webp</image:loc>
       <image:title>Kazakhstan flag colouring page — free printable outline</image:title>
-      <image:caption>Kazakhstan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Kazakhstan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -702,7 +917,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/kenya-flag-colouring-page.webp</image:loc>
       <image:title>Kenya flag colouring page — free printable outline</image:title>
-      <image:caption>Kenya flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Kenya flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -710,7 +925,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/kiribati-flag-colouring-page.webp</image:loc>
       <image:title>Kiribati flag colouring page — free printable outline</image:title>
-      <image:caption>Kiribati flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Kiribati flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -718,7 +933,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/kuwait-flag-colouring-page.webp</image:loc>
       <image:title>Kuwait flag colouring page — free printable outline</image:title>
-      <image:caption>Kuwait flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Kuwait flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -726,7 +941,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/kyrgyzstan-flag-colouring-page.webp</image:loc>
       <image:title>Kyrgyzstan flag colouring page — free printable outline</image:title>
-      <image:caption>Kyrgyzstan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Kyrgyzstan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -734,7 +949,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/laos-flag-colouring-page.webp</image:loc>
       <image:title>Laos flag colouring page — free printable outline</image:title>
-      <image:caption>Laos flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Laos flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -742,7 +957,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/latvia-flag-colouring-page.webp</image:loc>
       <image:title>Latvia flag colouring page — free printable outline</image:title>
-      <image:caption>Latvia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Latvia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -750,7 +965,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/lebanon-flag-colouring-page.webp</image:loc>
       <image:title>Lebanon flag colouring page — free printable outline</image:title>
-      <image:caption>Lebanon flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Lebanon flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -758,7 +973,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/lesotho-flag-colouring-page.webp</image:loc>
       <image:title>Lesotho flag colouring page — free printable outline</image:title>
-      <image:caption>Lesotho flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Lesotho flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -766,7 +981,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/liberia-flag-colouring-page.webp</image:loc>
       <image:title>Liberia flag colouring page — free printable outline</image:title>
-      <image:caption>Liberia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Liberia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -774,7 +989,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/libya-flag-colouring-page.webp</image:loc>
       <image:title>Libya flag colouring page — free printable outline</image:title>
-      <image:caption>Libya flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Libya flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -782,7 +997,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/liechtenstein-flag-colouring-page.webp</image:loc>
       <image:title>Liechtenstein flag colouring page — free printable outline</image:title>
-      <image:caption>Liechtenstein flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Liechtenstein flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -790,7 +1005,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/lithuania-flag-colouring-page.webp</image:loc>
       <image:title>Lithuania flag colouring page — free printable outline</image:title>
-      <image:caption>Lithuania flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Lithuania flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -798,7 +1013,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/luxembourg-flag-colouring-page.webp</image:loc>
       <image:title>Luxembourg flag colouring page — free printable outline</image:title>
-      <image:caption>Luxembourg flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Luxembourg flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/macau/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/macau-flag-colouring-page.webp</image:loc>
+      <image:title>Macau flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Macau flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -806,7 +1029,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/madagascar-flag-colouring-page.webp</image:loc>
       <image:title>Madagascar flag colouring page — free printable outline</image:title>
-      <image:caption>Madagascar flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Madagascar flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -814,7 +1037,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/malawi-flag-colouring-page.webp</image:loc>
       <image:title>Malawi flag colouring page — free printable outline</image:title>
-      <image:caption>Malawi flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Malawi flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -822,7 +1045,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/malaysia-flag-colouring-page.webp</image:loc>
       <image:title>Malaysia flag colouring page — free printable outline</image:title>
-      <image:caption>Malaysia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Malaysia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -830,7 +1053,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/maldives-flag-colouring-page.webp</image:loc>
       <image:title>Maldives flag colouring page — free printable outline</image:title>
-      <image:caption>Maldives flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Maldives flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -838,7 +1061,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mali-flag-colouring-page.webp</image:loc>
       <image:title>Mali flag colouring page — free printable outline</image:title>
-      <image:caption>Mali flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mali flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -846,7 +1069,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/malta-flag-colouring-page.webp</image:loc>
       <image:title>Malta flag colouring page — free printable outline</image:title>
-      <image:caption>Malta flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Malta flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -854,7 +1077,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/marshall-islands-flag-colouring-page.webp</image:loc>
       <image:title>Marshall Islands flag colouring page — free printable outline</image:title>
-      <image:caption>Marshall Islands flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Marshall Islands flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/martinique/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/martinique-flag-colouring-page.webp</image:loc>
+      <image:title>Martinique flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Martinique flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -862,7 +1093,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mauritania-flag-colouring-page.webp</image:loc>
       <image:title>Mauritania flag colouring page — free printable outline</image:title>
-      <image:caption>Mauritania flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mauritania flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -870,7 +1101,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mauritius-flag-colouring-page.webp</image:loc>
       <image:title>Mauritius flag colouring page — free printable outline</image:title>
-      <image:caption>Mauritius flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mauritius flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -878,7 +1109,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mexico-flag-colouring-page.webp</image:loc>
       <image:title>Mexico flag colouring page — free printable outline</image:title>
-      <image:caption>Mexico flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mexico flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -886,7 +1117,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/micronesia-flag-colouring-page.webp</image:loc>
       <image:title>Micronesia flag colouring page — free printable outline</image:title>
-      <image:caption>Micronesia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Micronesia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -894,7 +1125,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/moldova-flag-colouring-page.webp</image:loc>
       <image:title>Moldova flag colouring page — free printable outline</image:title>
-      <image:caption>Moldova flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Moldova flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -902,7 +1133,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/monaco-flag-colouring-page.webp</image:loc>
       <image:title>Monaco flag colouring page — free printable outline</image:title>
-      <image:caption>Monaco flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Monaco flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -910,7 +1141,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mongolia-flag-colouring-page.webp</image:loc>
       <image:title>Mongolia flag colouring page — free printable outline</image:title>
-      <image:caption>Mongolia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mongolia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -918,7 +1149,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/montenegro-flag-colouring-page.webp</image:loc>
       <image:title>Montenegro flag colouring page — free printable outline</image:title>
-      <image:caption>Montenegro flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Montenegro flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -926,7 +1157,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/morocco-flag-colouring-page.webp</image:loc>
       <image:title>Morocco flag colouring page — free printable outline</image:title>
-      <image:caption>Morocco flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Morocco flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -934,7 +1165,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/mozambique-flag-colouring-page.webp</image:loc>
       <image:title>Mozambique flag colouring page — free printable outline</image:title>
-      <image:caption>Mozambique flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Mozambique flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -942,7 +1173,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/myanmar-flag-colouring-page.webp</image:loc>
       <image:title>Myanmar flag colouring page — free printable outline</image:title>
-      <image:caption>Myanmar flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Myanmar flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -950,7 +1181,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/namibia-flag-colouring-page.webp</image:loc>
       <image:title>Namibia flag colouring page — free printable outline</image:title>
-      <image:caption>Namibia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Namibia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -958,7 +1189,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/nauru-flag-colouring-page.webp</image:loc>
       <image:title>Nauru flag colouring page — free printable outline</image:title>
-      <image:caption>Nauru flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Nauru flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -966,7 +1197,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/nepal-flag-colouring-page.webp</image:loc>
       <image:title>Nepal flag colouring page — free printable outline</image:title>
-      <image:caption>Nepal flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Nepal flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -974,7 +1205,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/netherlands-flag-colouring-page.webp</image:loc>
       <image:title>Netherlands flag colouring page — free printable outline</image:title>
-      <image:caption>Netherlands flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Netherlands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -982,7 +1213,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/new-zealand-flag-colouring-page.webp</image:loc>
       <image:title>New Zealand flag colouring page — free printable outline</image:title>
-      <image:caption>New Zealand flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable New Zealand flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -990,7 +1221,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/nicaragua-flag-colouring-page.webp</image:loc>
       <image:title>Nicaragua flag colouring page — free printable outline</image:title>
-      <image:caption>Nicaragua flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Nicaragua flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -998,7 +1229,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/niger-flag-colouring-page.webp</image:loc>
       <image:title>Niger flag colouring page — free printable outline</image:title>
-      <image:caption>Niger flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Niger flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1006,15 +1237,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/nigeria-flag-colouring-page.webp</image:loc>
       <image:title>Nigeria flag colouring page — free printable outline</image:title>
-      <image:caption>Nigeria flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Nigeria flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/colouring/north-korea/</loc>
+    <loc>https://flagatlas.co.uk/colouring/niue/</loc>
     <image:image>
-      <image:loc>https://flagatlas.co.uk/images/north-korea-flag-colouring-page.webp</image:loc>
-      <image:title>North Korea flag colouring page — free printable outline</image:title>
-      <image:caption>North Korea flag colouring page — free printable outline</image:caption>
+      <image:loc>https://flagatlas.co.uk/images/niue-flag-colouring-page.webp</image:loc>
+      <image:title>Niue flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Niue flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1022,7 +1253,39 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/north-macedonia-flag-colouring-page.webp</image:loc>
       <image:title>North Macedonia flag colouring page — free printable outline</image:title>
-      <image:caption>North Macedonia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable North Macedonia flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/north-korea/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/north-korea-flag-colouring-page.webp</image:loc>
+      <image:title>North Korea flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable North Korea flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/north-macedonia/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/north-macedonia-flag-colouring-page.webp</image:loc>
+      <image:title>North Macedonia flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable North Macedonia flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/northern-ireland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/northern-ireland-flag-colouring-page.webp</image:loc>
+      <image:title>Northern Ireland flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Northern Ireland flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/northern-mariana-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/northern-mariana-islands-flag-colouring-page.webp</image:loc>
+      <image:title>Northern Mariana Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Northern Mariana Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1030,7 +1293,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/norway-flag-colouring-page.webp</image:loc>
       <image:title>Norway flag colouring page — free printable outline</image:title>
-      <image:caption>Norway flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Norway flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1038,7 +1301,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/oman-flag-colouring-page.webp</image:loc>
       <image:title>Oman flag colouring page — free printable outline</image:title>
-      <image:caption>Oman flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Oman flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1046,7 +1309,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/pakistan-flag-colouring-page.webp</image:loc>
       <image:title>Pakistan flag colouring page — free printable outline</image:title>
-      <image:caption>Pakistan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Pakistan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1054,15 +1317,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/palau-flag-colouring-page.webp</image:loc>
       <image:title>Palau flag colouring page — free printable outline</image:title>
-      <image:caption>Palau flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Palau flag colouring page outline</image:caption>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://flagatlas.co.uk/colouring/palestine/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/palestine-flag-colouring-page.webp</image:loc>
-      <image:title>Palestine Flag Colouring Page</image:title>
-      <image:caption>Free printable Palestine flag colouring page outline.</image:caption>
+      <image:title>Palestine flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Palestine flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1070,7 +1333,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/panama-flag-colouring-page.webp</image:loc>
       <image:title>Panama flag colouring page — free printable outline</image:title>
-      <image:caption>Panama flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Panama flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1078,7 +1341,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/papua-new-guinea-flag-colouring-page.webp</image:loc>
       <image:title>Papua New Guinea flag colouring page — free printable outline</image:title>
-      <image:caption>Papua New Guinea flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Papua New Guinea flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1086,7 +1349,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/paraguay-flag-colouring-page.webp</image:loc>
       <image:title>Paraguay flag colouring page — free printable outline</image:title>
-      <image:caption>Paraguay flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Paraguay flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1094,7 +1357,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/peru-flag-colouring-page.webp</image:loc>
       <image:title>Peru flag colouring page — free printable outline</image:title>
-      <image:caption>Peru flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Peru flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1102,7 +1365,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/philippines-flag-colouring-page.webp</image:loc>
       <image:title>Philippines flag colouring page — free printable outline</image:title>
-      <image:caption>Philippines flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Philippines flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1110,7 +1373,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/poland-flag-colouring-page.webp</image:loc>
       <image:title>Poland flag colouring page — free printable outline</image:title>
-      <image:caption>Poland flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Poland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1118,7 +1381,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/portugal-flag-colouring-page.webp</image:loc>
       <image:title>Portugal flag colouring page — free printable outline</image:title>
-      <image:caption>Portugal flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Portugal flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/puerto-rico/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/puerto-rico-flag-colouring-page.webp</image:loc>
+      <image:title>Puerto Rico flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Puerto Rico flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1126,7 +1397,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/qatar-flag-colouring-page.webp</image:loc>
       <image:title>Qatar flag colouring page — free printable outline</image:title>
-      <image:caption>Qatar flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Qatar flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1134,7 +1405,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/republic-of-congo-flag-colouring-page.webp</image:loc>
       <image:title>Republic of Congo flag colouring page — free printable outline</image:title>
-      <image:caption>Republic of Congo flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Republic of Congo flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/republic-of-congo/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/republic-of-congo-flag-colouring-page.webp</image:loc>
+      <image:title>Republic of Congo flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Republic of Congo flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/reunion/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/reunion-flag-colouring-page.webp</image:loc>
+      <image:title>Réunion flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Réunion flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1142,7 +1429,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/romania-flag-colouring-page.webp</image:loc>
       <image:title>Romania flag colouring page — free printable outline</image:title>
-      <image:caption>Romania flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Romania flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1150,7 +1437,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/russia-flag-colouring-page.webp</image:loc>
       <image:title>Russia flag colouring page — free printable outline</image:title>
-      <image:caption>Russia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Russia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1158,31 +1445,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/rwanda-flag-colouring-page.webp</image:loc>
       <image:title>Rwanda flag colouring page — free printable outline</image:title>
-      <image:caption>Rwanda flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Rwanda flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://flagatlas.co.uk/colouring/saint-kitts-and-nevis/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/saint-kitts-and-nevis-flag-colouring-page.webp</image:loc>
-      <image:title>Saint Kitts &amp; Nevis flag colouring page — free printable outline</image:title>
-      <image:caption>Saint Kitts &amp; Nevis flag colouring page — free printable outline</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/colouring/samoa/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/images/samoa-flag-colouring-page.webp</image:loc>
-      <image:title>Samoa flag colouring page — free printable outline</image:title>
-      <image:caption>Samoa flag colouring page — free printable outline</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/colouring/sao-tome-and-principe/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/images/sao-tome-and-principe-flag-colouring-page.webp</image:loc>
-      <image:title>São Tomé &amp; Príncipe flag colouring page — free printable outline</image:title>
-      <image:caption>São Tomé &amp; Príncipe flag colouring page — free printable outline</image:caption>
+      <image:title>Saint Kitts and Nevis flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Saint Kitts and Nevis flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1190,23 +1461,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/saint-lucia-flag-colouring-page.webp</image:loc>
       <image:title>Saint Lucia flag colouring page — free printable outline</image:title>
-      <image:caption>Saint Lucia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Saint Lucia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://flagatlas.co.uk/colouring/saint-vincent/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/saint-vincent-flag-colouring-page.webp</image:loc>
-      <image:title>Saint Vincent flag colouring page — free printable outline</image:title>
-      <image:caption>Saint Vincent flag colouring page — free printable outline</image:caption>
+      <image:title>Saint Vincent and the Grenadines flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Saint Vincent and the Grenadines flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/colouring/saudi-arabia/</loc>
+    <loc>https://flagatlas.co.uk/colouring/samoa/</loc>
     <image:image>
-      <image:loc>https://flagatlas.co.uk/images/saudi-arabia-flag-colouring-page.webp</image:loc>
-      <image:title>Saudi Arabia flag colouring page — free printable outline</image:title>
-      <image:caption>Saudi Arabia flag colouring page — free printable outline</image:caption>
+      <image:loc>https://flagatlas.co.uk/images/samoa-flag-colouring-page.webp</image:loc>
+      <image:title>Samoa flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Samoa flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1214,7 +1485,39 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/san-marino-flag-colouring-page.webp</image:loc>
       <image:title>San Marino flag colouring page — free printable outline</image:title>
-      <image:caption>San Marino flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable San Marino flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/sao-tome-and-principe/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/sao-tome-and-principe-flag-colouring-page.webp</image:loc>
+      <image:title>São Tomé and Príncipe flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable São Tomé and Príncipe flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/sao-tome-and-principe/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/sao-tome-and-principe-flag-colouring-page.webp</image:loc>
+      <image:title>São Tomé and Príncipe flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable São Tomé and Príncipe flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/saudi-arabia/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/saudi-arabia-flag-colouring-page.webp</image:loc>
+      <image:title>Saudi Arabia flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Saudi Arabia flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/scotland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/scotland-flag-colouring-page.webp</image:loc>
+      <image:title>Scotland flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Scotland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1222,7 +1525,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/senegal-flag-colouring-page.webp</image:loc>
       <image:title>Senegal flag colouring page — free printable outline</image:title>
-      <image:caption>Senegal flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Senegal flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1230,7 +1533,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/serbia-flag-colouring-page.webp</image:loc>
       <image:title>Serbia flag colouring page — free printable outline</image:title>
-      <image:caption>Serbia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Serbia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1238,7 +1541,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/seychelles-flag-colouring-page.webp</image:loc>
       <image:title>Seychelles flag colouring page — free printable outline</image:title>
-      <image:caption>Seychelles flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Seychelles flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1246,7 +1549,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/sierra-leone-flag-colouring-page.webp</image:loc>
       <image:title>Sierra Leone flag colouring page — free printable outline</image:title>
-      <image:caption>Sierra Leone flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Sierra Leone flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/sierra-leone/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/sierra-leone-flag-colouring-page.webp</image:loc>
+      <image:title>Sierra Leone flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Sierra Leone flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1254,7 +1565,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/singapore-flag-colouring-page.webp</image:loc>
       <image:title>Singapore flag colouring page — free printable outline</image:title>
-      <image:caption>Singapore flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Singapore flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/sint-maarten/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/sint-maarten-flag-colouring-page.webp</image:loc>
+      <image:title>Sint Maarten flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Sint Maarten flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1262,7 +1581,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/slovakia-flag-colouring-page.webp</image:loc>
       <image:title>Slovakia flag colouring page — free printable outline</image:title>
-      <image:caption>Slovakia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Slovakia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1270,7 +1589,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/slovenia-flag-colouring-page.webp</image:loc>
       <image:title>Slovenia flag colouring page — free printable outline</image:title>
-      <image:caption>Slovenia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Slovenia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1278,7 +1597,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/solomon-islands-flag-colouring-page.webp</image:loc>
       <image:title>Solomon Islands flag colouring page — free printable outline</image:title>
-      <image:caption>Solomon Islands flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Solomon Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1286,7 +1605,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/somalia-flag-colouring-page.webp</image:loc>
       <image:title>Somalia flag colouring page — free printable outline</image:title>
-      <image:caption>Somalia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Somalia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1294,7 +1613,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/south-africa-flag-colouring-page.webp</image:loc>
       <image:title>South Africa flag colouring page — free printable outline</image:title>
-      <image:caption>South Africa flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable South Africa flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1302,7 +1621,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/south-korea-flag-colouring-page.webp</image:loc>
       <image:title>South Korea flag colouring page — free printable outline</image:title>
-      <image:caption>South Korea flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable South Korea flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1310,7 +1629,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/south-sudan-flag-colouring-page.webp</image:loc>
       <image:title>South Sudan flag colouring page — free printable outline</image:title>
-      <image:caption>South Sudan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable South Sudan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1318,7 +1637,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/spain-flag-colouring-page.webp</image:loc>
       <image:title>Spain flag colouring page — free printable outline</image:title>
-      <image:caption>Spain flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Spain flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1326,7 +1645,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/sri-lanka-flag-colouring-page.webp</image:loc>
       <image:title>Sri Lanka flag colouring page — free printable outline</image:title>
-      <image:caption>Sri Lanka flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Sri Lanka flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1334,7 +1653,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/sudan-flag-colouring-page.webp</image:loc>
       <image:title>Sudan flag colouring page — free printable outline</image:title>
-      <image:caption>Sudan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Sudan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1342,7 +1661,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/suriname-flag-colouring-page.webp</image:loc>
       <image:title>Suriname flag colouring page — free printable outline</image:title>
-      <image:caption>Suriname flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Suriname flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1350,7 +1669,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/sweden-flag-colouring-page.webp</image:loc>
       <image:title>Sweden flag colouring page — free printable outline</image:title>
-      <image:caption>Sweden flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Sweden flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1358,7 +1677,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/switzerland-flag-colouring-page.webp</image:loc>
       <image:title>Switzerland flag colouring page — free printable outline</image:title>
-      <image:caption>Switzerland flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Switzerland flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1366,7 +1685,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/syria-flag-colouring-page.webp</image:loc>
       <image:title>Syria flag colouring page — free printable outline</image:title>
-      <image:caption>Syria flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Syria flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1374,7 +1693,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/tajikistan-flag-colouring-page.webp</image:loc>
       <image:title>Tajikistan flag colouring page — free printable outline</image:title>
-      <image:caption>Tajikistan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Tajikistan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1382,7 +1701,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/tanzania-flag-colouring-page.webp</image:loc>
       <image:title>Tanzania flag colouring page — free printable outline</image:title>
-      <image:caption>Tanzania flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Tanzania flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1390,7 +1709,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/thailand-flag-colouring-page.webp</image:loc>
       <image:title>Thailand flag colouring page — free printable outline</image:title>
-      <image:caption>Thailand flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Thailand flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1398,7 +1717,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/togo-flag-colouring-page.webp</image:loc>
       <image:title>Togo flag colouring page — free printable outline</image:title>
-      <image:caption>Togo flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Togo flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1406,7 +1725,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/tonga-flag-colouring-page.webp</image:loc>
       <image:title>Tonga flag colouring page — free printable outline</image:title>
-      <image:caption>Tonga flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Tonga flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1414,7 +1733,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/trinidad-and-tobago-flag-colouring-page.webp</image:loc>
       <image:title>Trinidad and Tobago flag colouring page — free printable outline</image:title>
-      <image:caption>Trinidad and Tobago flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Trinidad and Tobago flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1422,7 +1741,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/tunisia-flag-colouring-page.webp</image:loc>
       <image:title>Tunisia flag colouring page — free printable outline</image:title>
-      <image:caption>Tunisia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Tunisia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1430,7 +1749,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/turkey-flag-colouring-page.webp</image:loc>
       <image:title>Turkey flag colouring page — free printable outline</image:title>
-      <image:caption>Turkey flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Turkey flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1438,7 +1757,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/turkmenistan-flag-colouring-page.webp</image:loc>
       <image:title>Turkmenistan flag colouring page — free printable outline</image:title>
-      <image:caption>Turkmenistan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Turkmenistan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1446,7 +1765,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/tuvalu-flag-colouring-page.webp</image:loc>
       <image:title>Tuvalu flag colouring page — free printable outline</image:title>
-      <image:caption>Tuvalu flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Tuvalu flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1454,7 +1773,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/uae-flag-colouring-page.webp</image:loc>
       <image:title>UAE flag colouring page — free printable outline</image:title>
-      <image:caption>UAE flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable UAE flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1462,7 +1781,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/uganda-flag-colouring-page.webp</image:loc>
       <image:title>Uganda flag colouring page — free printable outline</image:title>
-      <image:caption>Uganda flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Uganda flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1470,7 +1789,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/ukraine-flag-colouring-page.webp</image:loc>
       <image:title>Ukraine flag colouring page — free printable outline</image:title>
-      <image:caption>Ukraine flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Ukraine flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/uae/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/uae-flag-colouring-page.webp</image:loc>
+      <image:title>UAE flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable UAE flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1478,7 +1805,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/united-kingdom-flag-colouring-page.webp</image:loc>
       <image:title>United Kingdom flag colouring page — free printable outline</image:title>
-      <image:caption>United Kingdom flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable United Kingdom flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1486,7 +1813,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/united-states-flag-colouring-page.webp</image:loc>
       <image:title>United States flag colouring page — free printable outline</image:title>
-      <image:caption>United States flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable United States flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1494,7 +1821,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/uruguay-flag-colouring-page.webp</image:loc>
       <image:title>Uruguay flag colouring page — free printable outline</image:title>
-      <image:caption>Uruguay flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Uruguay flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/us-virgin-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/us-virgin-islands-flag-colouring-page.webp</image:loc>
+      <image:title>US Virgin Islands flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable US Virgin Islands flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1502,7 +1837,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/uzbekistan-flag-colouring-page.webp</image:loc>
       <image:title>Uzbekistan flag colouring page — free printable outline</image:title>
-      <image:caption>Uzbekistan flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Uzbekistan flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1510,15 +1845,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/vanuatu-flag-colouring-page.webp</image:loc>
       <image:title>Vanuatu flag colouring page — free printable outline</image:title>
-      <image:caption>Vanuatu flag colouring page — free printable outline</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/colouring/venezuela/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/images/venezuela-flag-colouring-page.webp</image:loc>
-      <image:title>Venezuela flag colouring page — free printable outline</image:title>
-      <image:caption>Venezuela flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Vanuatu flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1526,7 +1853,15 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/vatican-city-flag-colouring-page.webp</image:loc>
       <image:title>Vatican City flag colouring page — free printable outline</image:title>
-      <image:caption>Vatican City flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Vatican City flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/venezuela/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/venezuela-flag-colouring-page.webp</image:loc>
+      <image:title>Venezuela flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Venezuela flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1534,7 +1869,23 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/vietnam-flag-colouring-page.webp</image:loc>
       <image:title>Vietnam flag colouring page — free printable outline</image:title>
-      <image:caption>Vietnam flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Vietnam flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/wales/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/wales-flag-colouring-page.webp</image:loc>
+      <image:title>Wales flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Wales flag colouring page outline</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/colouring/western-sahara/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/images/western-sahara-flag-colouring-page.webp</image:loc>
+      <image:title>Western Sahara flag colouring page — free printable outline</image:title>
+      <image:caption>Free printable Western Sahara flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1542,7 +1893,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/yemen-flag-colouring-page.webp</image:loc>
       <image:title>Yemen flag colouring page — free printable outline</image:title>
-      <image:caption>Yemen flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Yemen flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1550,7 +1901,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/zambia-flag-colouring-page.webp</image:loc>
       <image:title>Zambia flag colouring page — free printable outline</image:title>
-      <image:caption>Zambia flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Zambia flag colouring page outline</image:caption>
     </image:image>
   </url>
   <url>
@@ -1558,7 +1909,7 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/images/zimbabwe-flag-colouring-page.webp</image:loc>
       <image:title>Zimbabwe flag colouring page — free printable outline</image:title>
-      <image:caption>Zimbabwe flag colouring page — free printable outline</image:caption>
+      <image:caption>Free printable Zimbabwe flag colouring page outline</image:caption>
     </image:image>
   </url>
 </urlset>

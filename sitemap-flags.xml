@@ -1,17 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://flagatlas.co.uk/explorer/﻿afghanistan/</loc>
+    <loc>https://flagatlas.co.uk/explorer/afghanistan/</loc>
     <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/﻿afghanistan-flag.png</image:loc>
-      <image:title>Flag of ﻿afghanistan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/aland/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/aland-flag.png</image:loc>
-      <image:title>Flag of Aland</image:title>
+      <image:loc>https://flagatlas.co.uk/flags/afghanistan-flag.png</image:loc>
+      <image:title>Flag of Afghanistan</image:title>
     </image:image>
   </url>
   <url>
@@ -26,13 +19,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/algeria-flag.png</image:loc>
       <image:title>Flag of Algeria</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/american-samoa/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/american-samoa-flag.png</image:loc>
-      <image:title>Flag of American Samoa</image:title>
     </image:image>
   </url>
   <url>
@@ -53,7 +39,7 @@
     <loc>https://flagatlas.co.uk/explorer/antigua-and-barbuda/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/antigua-and-barbuda-flag.png</image:loc>
-      <image:title>Flag of Antigua And Barbuda</image:title>
+      <image:title>Flag of Antigua and Barbuda</image:title>
     </image:image>
   </url>
   <url>
@@ -68,13 +54,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/armenia-flag.png</image:loc>
       <image:title>Flag of Armenia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/aruba/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/aruba-flag.png</image:loc>
-      <image:title>Flag of Aruba</image:title>
     </image:image>
   </url>
   <url>
@@ -155,13 +134,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/bermuda/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/bermuda-flag.png</image:loc>
-      <image:title>Flag of Bermuda</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/bhutan/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/bhutan-flag.png</image:loc>
@@ -179,7 +151,7 @@
     <loc>https://flagatlas.co.uk/explorer/bosnia-and-herzegovina/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/bosnia-and-herzegovina-flag.png</image:loc>
-      <image:title>Flag of Bosnia And Herzegovina</image:title>
+      <image:title>Flag of Bosnia and Herzegovina</image:title>
     </image:image>
   </url>
   <url>
@@ -194,13 +166,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/brazil-flag.png</image:loc>
       <image:title>Flag of Brazil</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/british-virgin-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/british-virgin-islands-flag.png</image:loc>
-      <image:title>Flag of British Virgin Islands</image:title>
     </image:image>
   </url>
   <url>
@@ -260,13 +225,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/cayman-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/cayman-islands-flag.png</image:loc>
-      <image:title>Flag of Cayman Islands</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/central-african-republic/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/central-african-republic-flag.png</image:loc>
@@ -309,24 +267,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/cook-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/cook-islands-flag.png</image:loc>
-      <image:title>Flag of Cook Islands</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/costa-rica/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/costa-rica-flag.png</image:loc>
       <image:title>Flag of Costa Rica</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/cote-divoire/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/cote-divoire-flag.png</image:loc>
-      <image:title>Flag of Cote Divoire</image:title>
     </image:image>
   </url>
   <url>
@@ -344,13 +288,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/curacao/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/curacao-flag.png</image:loc>
-      <image:title>Flag of Curacao</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/cyprus/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/cyprus-flag.png</image:loc>
@@ -361,7 +298,7 @@
     <loc>https://flagatlas.co.uk/explorer/czech-republic/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/czech-republic-flag.png</image:loc>
-      <image:title>Flag of Czech Republic</image:title>
+      <image:title>Flag of Czechia</image:title>
     </image:image>
   </url>
   <url>
@@ -396,7 +333,7 @@
     <loc>https://flagatlas.co.uk/explorer/dr-congo/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/dr-congo-flag.png</image:loc>
-      <image:title>Flag of Dr Congo</image:title>
+      <image:title>Flag of DR Congo</image:title>
     </image:image>
   </url>
   <url>
@@ -425,13 +362,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/el-salvador-flag.png</image:loc>
       <image:title>Flag of El Salvador</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/england/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/england-flag.png</image:loc>
-      <image:title>Flag of England</image:title>
     </image:image>
   </url>
   <url>
@@ -470,20 +400,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/falkland-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/falkland-islands-flag.png</image:loc>
-      <image:title>Flag of Falkland Islands</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/faroe-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/faroe-islands-flag.png</image:loc>
-      <image:title>Flag of Faroe Islands</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/fiji/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/fiji-flag.png</image:loc>
@@ -502,20 +418,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/france-flag.png</image:loc>
       <image:title>Flag of France</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/french-guiana/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/french-guiana-flag.png</image:loc>
-      <image:title>Flag of French Guiana</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/french-polynesia/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/french-polynesia-flag.png</image:loc>
-      <image:title>Flag of French Polynesia</image:title>
     </image:image>
   </url>
   <url>
@@ -561,31 +463,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/greenland/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/greenland-flag.png</image:loc>
-      <image:title>Flag of Greenland</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/grenada/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/grenada-flag.png</image:loc>
       <image:title>Flag of Grenada</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/guadeloupe/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/guadeloupe-flag.png</image:loc>
-      <image:title>Flag of Guadeloupe</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/guam/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/guam-flag.png</image:loc>
-      <image:title>Flag of Guam</image:title>
     </image:image>
   </url>
   <url>
@@ -596,24 +477,17 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/guernsey/</loc>
+    <loc>https://flagatlas.co.uk/explorer/guinea/</loc>
     <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/guernsey-flag.png</image:loc>
-      <image:title>Flag of Guernsey</image:title>
+      <image:loc>https://flagatlas.co.uk/flags/guinea-flag.png</image:loc>
+      <image:title>Flag of Guinea</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://flagatlas.co.uk/explorer/guinea-bissau/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/guinea-bissau-flag.png</image:loc>
-      <image:title>Flag of Guinea Bissau</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/guinea/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/guinea-flag.png</image:loc>
-      <image:title>Flag of Guinea</image:title>
+      <image:title>Flag of Guinea-Bissau</image:title>
     </image:image>
   </url>
   <url>
@@ -635,13 +509,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/honduras-flag.png</image:loc>
       <image:title>Flag of Honduras</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/hong-kong/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/hong-kong-flag.png</image:loc>
-      <image:title>Flag of Hong Kong</image:title>
     </image:image>
   </url>
   <url>
@@ -694,13 +561,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/isle-of-man/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/isle-of-man-flag.png</image:loc>
-      <image:title>Flag of Isle Of Man</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/israel/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/israel-flag.png</image:loc>
@@ -726,13 +586,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/japan-flag.png</image:loc>
       <image:title>Flag of Japan</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/jersey/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/jersey-flag.png</image:loc>
-      <image:title>Flag of Jersey</image:title>
     </image:image>
   </url>
   <url>
@@ -848,13 +701,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/macau/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/macau-flag.png</image:loc>
-      <image:title>Flag of Macau</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/madagascar/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/madagascar-flag.png</image:loc>
@@ -901,13 +747,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/marshall-islands-flag.png</image:loc>
       <image:title>Flag of Marshall Islands</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/martinique/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/martinique-flag.png</image:loc>
-      <image:title>Flag of Martinique</image:title>
     </image:image>
   </url>
   <url>
@@ -1044,13 +883,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/niue/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/niue-flag.png</image:loc>
-      <image:title>Flag of Niue</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/north-korea/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/north-korea-flag.png</image:loc>
@@ -1062,20 +894,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/north-macedonia-flag.png</image:loc>
       <image:title>Flag of North Macedonia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/northern-ireland/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/northern-ireland-flag.png</image:loc>
-      <image:title>Flag of Northern Ireland</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/northern-mariana-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/northern-mariana-islands-flag.png</image:loc>
-      <image:title>Flag of Northern Mariana Islands</image:title>
     </image:image>
   </url>
   <url>
@@ -1180,14 +998,7 @@
     <loc>https://flagatlas.co.uk/explorer/republic-of-congo/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/republic-of-congo-flag.png</image:loc>
-      <image:title>Flag of Republic Of Congo</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/reunion/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/reunion-flag.png</image:loc>
-      <image:title>Flag of Reunion</image:title>
+      <image:title>Flag of Republic of Congo</image:title>
     </image:image>
   </url>
   <url>
@@ -1205,10 +1016,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://flagatlas.co.uk/explorer/s-o-tom-and-pr-ncipe/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/sao-tome-and-principe-flag.png</image:loc>
+      <image:title>Flag of São Tomé and Príncipe</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://flagatlas.co.uk/explorer/saint-kitts-and-nevis/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/saint-kitts-and-nevis-flag.png</image:loc>
-      <image:title>Flag of Saint Kitts And Nevis</image:title>
+      <image:title>Flag of Saint Kitts and Nevis</image:title>
     </image:image>
   </url>
   <url>
@@ -1216,13 +1034,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/saint-lucia-flag.png</image:loc>
       <image:title>Flag of Saint Lucia</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/saint-vincent-and-the-grenadines/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/saint-vincent-and-the-grenadines-flag.png</image:loc>
-      <image:title>Flag of Saint Vincent And The Grenadines</image:title>
     </image:image>
   </url>
   <url>
@@ -1237,13 +1048,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/san-marino-flag.png</image:loc>
       <image:title>Flag of San Marino</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/sao-tome-and-principe/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/sao-tome-and-principe-flag.png</image:loc>
-      <image:title>Flag of Sao Tome And Principe</image:title>
     </image:image>
   </url>
   <url>
@@ -1293,13 +1097,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/singapore-flag.png</image:loc>
       <image:title>Flag of Singapore</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/sint-maarten/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/sint-maarten-flag.png</image:loc>
-      <image:title>Flag of Sint Maarten</image:title>
     </image:image>
   </url>
   <url>
@@ -1401,13 +1198,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/taiwan/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/taiwan-flag.png</image:loc>
-      <image:title>Flag of Taiwan</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/tajikistan/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/tajikistan-flag.png</image:loc>
@@ -1440,13 +1230,6 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/tonga-flag.png</image:loc>
       <image:title>Flag of Tonga</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/trinidad-and-tobago/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/trinidad-and-tobago-flag.png</image:loc>
-      <image:title>Flag of Trinidad And Tobago</image:title>
     </image:image>
   </url>
   <url>
@@ -1520,20 +1303,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://flagatlas.co.uk/explorer/us-virgin-islands/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/us-virgin-islands-flag.png</image:loc>
-      <image:title>Flag of Us Virgin Islands</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://flagatlas.co.uk/explorer/uzbekistan/</loc>
-    <image:image>
-      <image:loc>https://flagatlas.co.uk/flags/uzbekistan-flag.png</image:loc>
-      <image:title>Flag of Uzbekistan</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://flagatlas.co.uk/explorer/vanuatu/</loc>
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/vanuatu-flag.png</image:loc>
@@ -1594,6 +1363,244 @@
     <image:image>
       <image:loc>https://flagatlas.co.uk/flags/zimbabwe-flag.png</image:loc>
       <image:title>Flag of Zimbabwe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/aland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/aland-flag.png</image:loc>
+      <image:title>Flag of Åland — a blue field with a red-and-yellow Nordic cross</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/american-samoa/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/american-samoa-flag.png</image:loc>
+      <image:title>Flag of American Samoa — a blue field and red-edged white triangle with a bald eagle holding a war club and fly-whisk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/aruba/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/aruba-flag.png</image:loc>
+      <image:title>Flag of Aruba — a light-blue field with two yellow stripes and a red four-pointed star</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/bermuda/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/bermuda-flag.png</image:loc>
+      <image:title>Flag of Bermuda</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/british-virgin-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/british-virgin-islands-flag.png</image:loc>
+      <image:title>Flag of the British Virgin Islands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/cayman-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/cayman-islands-flag.png</image:loc>
+      <image:title>Flag of the Cayman Islands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/cook-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/cook-islands-flag.png</image:loc>
+      <image:title>Flag of the Cook Islands — blue with a Union Jack and a ring of 15 white stars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/curacao/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/curacao-flag.png</image:loc>
+      <image:title>Flag of Curaçao — a blue field with a yellow stripe and two white stars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/england/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/england-flag.png</image:loc>
+      <image:title>Flag of England — the red St George's Cross on a white field</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/falkland-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/falkland-islands-flag.png</image:loc>
+      <image:title>Flag of the Falkland Islands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/faroe-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/faroe-islands-flag.png</image:loc>
+      <image:title>Flag of the Faroe Islands — a red Nordic cross with a blue border on white</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/french-guiana/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/french-guiana-flag.png</image:loc>
+      <image:title>Local flag of French Guiana — green and yellow diagonal with a red star</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/french-polynesia/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/french-polynesia-flag.png</image:loc>
+      <image:title>Flag of French Polynesia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/gibraltar/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/gibraltar-flag.png</image:loc>
+      <image:title>Flag of Gibraltar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/greenland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/greenland-flag.png</image:loc>
+      <image:title>Flag of Greenland — a white and red field with an offset two-tone disc</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/guadeloupe/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/guadeloupe-flag.png</image:loc>
+      <image:title>Local flag of Guadeloupe — green bands, a red field and a gold star</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/guam/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/guam-flag.png</image:loc>
+      <image:title>Flag of Guam — dark blue with a red border and a central island seal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/guernsey/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/guernsey-flag.png</image:loc>
+      <image:title>Flag of Guernsey</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/hong-kong/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/hong-kong-flag.png</image:loc>
+      <image:title>Flag of Hong Kong — a red field with a white Bauhinia flower and five red stars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/isle-of-man/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/isle-of-man-flag.png</image:loc>
+      <image:title>Flag of the Isle of Man</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/jersey/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/jersey-flag.png</image:loc>
+      <image:title>Flag of Jersey</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/macau/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/macau-flag.png</image:loc>
+      <image:title>Flag of Macau — a green field with a white lotus over a bridge, beneath five yellow stars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/martinique/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/martinique-flag.png</image:loc>
+      <image:title>Flag of Martinique — red, green and black</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/niue/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/niue-flag.png</image:loc>
+      <image:title>Flag of Niue — yellow with a Union Jack and five stars</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/northern-ireland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/northern-ireland-flag.png</image:loc>
+      <image:title>The Ulster Banner — a white flag with a red cross, a crowned six-pointed star and the Red Hand of Ulster</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/northern-mariana-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/northern-mariana-islands-flag.png</image:loc>
+      <image:title>Flag of the Northern Mariana Islands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/puerto-rico/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/puerto-rico-flag.png</image:loc>
+      <image:title>Flag of Puerto Rico</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/reunion/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/reunion-flag.png</image:loc>
+      <image:title>Flag of Réunion — the Radiant Volcano</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/scotland/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/scotland-flag.png</image:loc>
+      <image:title>Flag of Scotland — the Saltire, a white diagonal cross on a blue field</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/sint-maarten/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/sint-maarten-flag.png</image:loc>
+      <image:title>Flag of Sint Maarten — red and blue bands with a white triangle and coat of arms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/taiwan/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/taiwan-flag.png</image:loc>
+      <image:title>Flag of Taiwan — red with a blue canton and a white twelve-ray sun</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/us-virgin-islands/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/us-virgin-islands-flag.png</image:loc>
+      <image:title>Flag of the U.S. Virgin Islands — white with a golden eagle holding a laurel branch and three arrows, between the letters V and I</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/wales/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/wales-flag.png</image:loc>
+      <image:title>Flag of Wales — the Red Dragon on a green and white field</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://flagatlas.co.uk/territories/western-sahara/</loc>
+    <image:image>
+      <image:loc>https://flagatlas.co.uk/flags/western-sahara-flag.png</image:loc>
+      <image:title>Flag of Western Sahara — black, white and green bands with a red chevron, crescent and star</image:title>
     </image:image>
   </url>
 </urlset>
